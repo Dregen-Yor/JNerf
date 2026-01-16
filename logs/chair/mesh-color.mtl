@@ -1,0 +1,7 @@
+# Material file for mesh-color.obj
+newmtl vertex_color
+Ka 1.0 1.0 1.0
+Kd 0.8 0.8 0.8
+Ks 0.0 0.0 0.0
+d 1.0
+illum 2
